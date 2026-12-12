@@ -1,0 +1,2 @@
+# autoscout
+Scout file drops
